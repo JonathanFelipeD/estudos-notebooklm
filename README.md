@@ -34,7 +34,8 @@ A proposta é transformar a IA em um **“segundo cérebro”**, capaz de auxili
 com base nas fontes obtidas, tratando-se de um estudante iniciante na programação, quais os principais pontos da programação em python,
 algo que é necessário para um estudante se tornar um profissional no futuro
 
-## **Resposta:** Para um estudante iniciante que almeja se tornar um profissional de Python, o caminho envolve não apenas aprender a escrever código, mas entender como organizá-lo e torná-lo legível para outros desenvolvedores. Com base nas fontes, os pontos principais podem ser divididos nos seguintes pilares:
+## **Resposta:** 
+Para um estudante iniciante que almeja se tornar um profissional de Python, o caminho envolve não apenas aprender a escrever código, mas entender como organizá-lo e torná-lo legível para outros desenvolvedores. Com base nas fontes, os pontos principais podem ser divididos nos seguintes pilares:
 
 ### 1. Fundamentos e Sintaxe Básica
 Dominar a base é essencial para qualquer automação ou desenvolvimento futuro.
@@ -78,9 +79,10 @@ Use um exemplo prático (como um sistema de organização de arquivos) e mostre:
 - por que ele é necessário
 - como eles trabalham juntos
 
-Organize a explicação de forma progressiva e didática, como um professor.
+Organize a explicação de forma progressiva e didática, como um professor. 
 
-## **Resposta:** Vamos dividir esse aprendizado em cinco etapas progressivas:
+## **Resposta:** 
+Vamos dividir esse aprendizado em cinco etapas progressivas:
 
 ### 1. A Estrutura do Projeto (O Esqueleto)
 Antes de escrever a primeira linha de lógica, um profissional organiza onde o código ficará.
@@ -119,7 +121,7 @@ Neste projeto real, o **Layout** provê a casa, a **Classe** define os moradores
 
 # Miniguia de Estudo — Python (Fundamentos à Prática)
 ## 📌 Resumo Estruturado
-*🔹 1. Fundamentos da Linguagem*
+### *🔹 1. Fundamentos da Linguagem*
 
 Python é uma linguagem de programação de alto nível, focada em legibilidade e produtividade.
 
@@ -132,7 +134,7 @@ Principais elementos:
 
 👉 Uso prático: base para qualquer script ou automação
 
-*🔹 2. Estrutura e Boas Práticas*
+### *🔹 2. Estrutura e Boas Práticas*
 
 Organizar código é essencial para escalabilidade.
 
@@ -145,7 +147,7 @@ Principais pontos:
 
 👉 Uso prático: facilita manutenção e colaboração
 
-*🔹 3. Programação Orientada a Objetos (POO)*
+### *🔹 3. Programação Orientada a Objetos (POO)*
 
 Permite modelar problemas reais com mais organização.
 
@@ -158,7 +160,7 @@ Principais conceitos:
 
 👉 Uso prático: sistemas maiores e reutilizáveis
 
-*🔹 4. Manipulação de Arquivos e Erros*
+### *🔹 4. Manipulação de Arquivos e Erros*
 
 Interação com o sistema operacional.
 
@@ -170,7 +172,7 @@ Principais conceitos:
 
 👉 Uso prático: automações reais (ex: organizar arquivos)
 
-*🔹 5. Integração dos Conceitos*
+### *🔹 5. Integração dos Conceitos*
 
 Em um projeto real:
 
@@ -183,19 +185,34 @@ Em um projeto real:
 
 👉 Resultado: código funcional, organizado e profissional
 
-## 📖 📚 Glossário
-- Variável: espaço na memória para armazenar dados
-- Função: bloco de código reutilizável
-- Loop (for/while): repetição de ações
-- Condicional (if): tomada de decisão
-- Classe: estrutura que define objetos
-- Objeto: instância de uma classe
-- Método: função dentro de uma classe
-- self: referência ao próprio objeto
-- Exceção: erro durante execução
-- try...except: tratamento de erros
-- Módulo: arquivo Python reutilizável
-- Pacote: conjunto de módulos
-- PEP 8: padrão de escrita de código Python
+## 📚 Glossário
+- **Variável:** espaço na memória para armazenar dados
+- **Função:** bloco de código reutilizável
+- **Loop (for/while):** repetição de ações
+- **Condicional (if):** tomada de decisão
+- **Classe:** estrutura que define objetos
+- **Objeto:** instância de uma classe
+- **Método:** função dentro de uma classe
+- **self:** referência ao próprio objeto
+- **Exceção:** erro durante execução
+- **try...except:** tratamento de erros
+- **Módulo:** arquivo Python reutilizável
+- **Pacote:** conjunto de módulos
+- **PEP 8:** padrão de escrita de código Python
 
+# Prompts Reutilizáveis
 
+### Aprendizado básico
+- Explique [conceito] em Python de forma simples, com exemplo prático e aplicação real.
+### Aprofundamento
+- Aprofunde o conceito de [tema] em Python, mostrando boas práticas e erros comuns.
+### Conexão de conceitos
+- Explique como [conceito 1] e [conceito 2] trabalham juntos em um projeto real em Python.
+### Geração de código
+- Crie um exemplo prático em Python que utilize [conceitos], explicando o código passo a passo.
+### Revisão de código
+- Analise este código Python, melhore sua estrutura e aplique boas práticas 
+### Debug e erros
+- Explique o erro neste código Python e mostre como corrigir
+### Estudo progressivo (modo professor)
+- Ensine [tema] em Python de forma progressiva (iniciante → intermediário), com exemplos e exercícios.
